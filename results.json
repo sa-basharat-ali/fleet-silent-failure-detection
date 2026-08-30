@@ -1,0 +1,741 @@
+{
+  "sensitivity": [
+    {
+      "z": -2.5,
+      "caught": 43,
+      "bad_device_days": 58,
+      "incidents_per_day": 1.1555555555555554,
+      "false_per_day": 0.6777777777777778
+    },
+    {
+      "z": -3.0,
+      "caught": 43,
+      "bad_device_days": 58,
+      "incidents_per_day": 1.1222222222222222,
+      "false_per_day": 0.6444444444444445
+    },
+    {
+      "z": -3.5,
+      "caught": 43,
+      "bad_device_days": 58,
+      "incidents_per_day": 1.1222222222222222,
+      "false_per_day": 0.6444444444444445
+    },
+    {
+      "z": -4.0,
+      "caught": 43,
+      "bad_device_days": 58,
+      "incidents_per_day": 1.1222222222222222,
+      "false_per_day": 0.6444444444444445
+    },
+    {
+      "z": -5.0,
+      "caught": 43,
+      "bad_device_days": 58,
+      "incidents_per_day": 1.1222222222222222,
+      "false_per_day": 0.6444444444444445
+    }
+  ],
+  "second_fleet": {
+    "baseline": {
+      "by_mode": [
+        {
+          "mode": "clock_drift",
+          "n": 8,
+          "caught": 0,
+          "detection_rate": 0.0,
+          "median_latency_days": null,
+          "bad_device_days": 205
+        },
+        {
+          "mode": "coverage_gap",
+          "n": 8,
+          "caught": 0,
+          "detection_rate": 0.0,
+          "median_latency_days": null,
+          "bad_device_days": 330
+        },
+        {
+          "mode": "hard_offline",
+          "n": 9,
+          "caught": 9,
+          "detection_rate": 1.0,
+          "median_latency_days": 0,
+          "bad_device_days": 0
+        },
+        {
+          "mode": "partial_degrade",
+          "n": 9,
+          "caught": 9,
+          "detection_rate": 1.0,
+          "median_latency_days": 0,
+          "bad_device_days": 1
+        },
+        {
+          "mode": "stale_repeat",
+          "n": 8,
+          "caught": 1,
+          "detection_rate": 0.125,
+          "median_latency_days": 2,
+          "bad_device_days": 310
+        }
+      ],
+      "caught": 19,
+      "total": 42,
+      "bad_device_days": 846,
+      "incidents": 88,
+      "false_incidents": 56,
+      "incidents_per_day": 0.9777777777777777,
+      "false_per_day": 0.6222222222222222,
+      "precision": 0.36363636363636365
+    },
+    "proposed": {
+      "by_mode": [
+        {
+          "mode": "clock_drift",
+          "n": 8,
+          "caught": 8,
+          "detection_rate": 1.0,
+          "median_latency_days": 1.0,
+          "bad_device_days": 7
+        },
+        {
+          "mode": "coverage_gap",
+          "n": 8,
+          "caught": 8,
+          "detection_rate": 1.0,
+          "median_latency_days": 2.0,
+          "bad_device_days": 14
+        },
+        {
+          "mode": "hard_offline",
+          "n": 9,
+          "caught": 9,
+          "detection_rate": 1.0,
+          "median_latency_days": 1,
+          "bad_device_days": 9
+        },
+        {
+          "mode": "partial_degrade",
+          "n": 9,
+          "caught": 9,
+          "detection_rate": 1.0,
+          "median_latency_days": 1,
+          "bad_device_days": 9
+        },
+        {
+          "mode": "stale_repeat",
+          "n": 8,
+          "caught": 8,
+          "detection_rate": 1.0,
+          "median_latency_days": 2.0,
+          "bad_device_days": 15
+        }
+      ],
+      "caught": 42,
+      "total": 42,
+      "bad_device_days": 54,
+      "incidents": 88,
+      "false_incidents": 46,
+      "incidents_per_day": 0.9777777777777777,
+      "false_per_day": 0.5111111111111111,
+      "precision": 0.4772727272727273
+    }
+  },
+  "baseline": {
+    "by_mode": [
+      {
+        "mode": "clock_drift",
+        "n": 8,
+        "caught": 0,
+        "detection_rate": 0.0,
+        "median_latency_days": null,
+        "bad_device_days": 391
+      },
+      {
+        "mode": "coverage_gap",
+        "n": 8,
+        "caught": 0,
+        "detection_rate": 0.0,
+        "median_latency_days": null,
+        "bad_device_days": 329
+      },
+      {
+        "mode": "hard_offline",
+        "n": 9,
+        "caught": 9,
+        "detection_rate": 1.0,
+        "median_latency_days": 0,
+        "bad_device_days": 0
+      },
+      {
+        "mode": "partial_degrade",
+        "n": 9,
+        "caught": 9,
+        "detection_rate": 1.0,
+        "median_latency_days": 0,
+        "bad_device_days": 1
+      },
+      {
+        "mode": "stale_repeat",
+        "n": 9,
+        "caught": 0,
+        "detection_rate": 0.0,
+        "median_latency_days": null,
+        "bad_device_days": 376
+      }
+    ],
+    "caught": 18,
+    "total": 43,
+    "bad_device_days": 1097,
+    "incidents": 82,
+    "false_incidents": 57,
+    "incidents_per_day": 0.9111111111111111,
+    "false_per_day": 0.6333333333333333,
+    "precision": 0.30487804878048785
+  },
+  "proposed": {
+    "by_mode": [
+      {
+        "mode": "clock_drift",
+        "n": 8,
+        "caught": 8,
+        "detection_rate": 1.0,
+        "median_latency_days": 1.0,
+        "bad_device_days": 7
+      },
+      {
+        "mode": "coverage_gap",
+        "n": 8,
+        "caught": 8,
+        "detection_rate": 1.0,
+        "median_latency_days": 2.0,
+        "bad_device_days": 16
+      },
+      {
+        "mode": "hard_offline",
+        "n": 9,
+        "caught": 9,
+        "detection_rate": 1.0,
+        "median_latency_days": 1,
+        "bad_device_days": 8
+      },
+      {
+        "mode": "partial_degrade",
+        "n": 9,
+        "caught": 9,
+        "detection_rate": 1.0,
+        "median_latency_days": 1,
+        "bad_device_days": 9
+      },
+      {
+        "mode": "stale_repeat",
+        "n": 9,
+        "caught": 9,
+        "detection_rate": 1.0,
+        "median_latency_days": 2,
+        "bad_device_days": 18
+      }
+    ],
+    "caught": 43,
+    "total": 43,
+    "bad_device_days": 58,
+    "incidents": 101,
+    "false_incidents": 58,
+    "incidents_per_day": 1.1222222222222222,
+    "false_per_day": 0.6444444444444445,
+    "precision": 0.4257425742574258
+  },
+  "facility_impact": [
+    {
+      "facility_id": "FAC065",
+      "customer": "CUST10",
+      "share": 0.8,
+      "devices": 4,
+      "total_devices": 5,
+      "days_open": 43,
+      "locations_at_risk": 2560,
+      "flags": [
+        "coverage",
+        "stale",
+        "volume",
+        "zone"
+      ]
+    },
+    {
+      "facility_id": "FAC025",
+      "customer": "CUST06",
+      "share": 0.4,
+      "devices": 2,
+      "total_devices": 5,
+      "days_open": 65,
+      "locations_at_risk": 1280,
+      "flags": [
+        "clock",
+        "coverage",
+        "stale"
+      ]
+    },
+    {
+      "facility_id": "FAC079",
+      "customer": "CUST11",
+      "share": 0.4,
+      "devices": 2,
+      "total_devices": 5,
+      "days_open": 62,
+      "locations_at_risk": 1280,
+      "flags": [
+        "coverage",
+        "volume",
+        "zone"
+      ]
+    },
+    {
+      "facility_id": "FAC022",
+      "customer": "CUST02",
+      "share": 0.6666666666666666,
+      "devices": 2,
+      "total_devices": 3,
+      "days_open": 34,
+      "locations_at_risk": 1600,
+      "flags": [
+        "clock",
+        "coverage",
+        "volume"
+      ]
+    },
+    {
+      "facility_id": "FAC076",
+      "customer": "CUST07",
+      "share": 0.5,
+      "devices": 1,
+      "total_devices": 2,
+      "days_open": 63,
+      "locations_at_risk": 800,
+      "flags": [
+        "coverage",
+        "zone"
+      ]
+    },
+    {
+      "facility_id": "FAC038",
+      "customer": "CUST12",
+      "share": 0.5,
+      "devices": 1,
+      "total_devices": 2,
+      "days_open": 62,
+      "locations_at_risk": 800,
+      "flags": [
+        "coverage",
+        "zone"
+      ]
+    },
+    {
+      "facility_id": "FAC068",
+      "customer": "CUST02",
+      "share": 0.3333333333333333,
+      "devices": 1,
+      "total_devices": 3,
+      "days_open": 60,
+      "locations_at_risk": 800,
+      "flags": [
+        "coverage",
+        "stale"
+      ]
+    },
+    {
+      "facility_id": "FAC044",
+      "customer": "CUST11",
+      "share": 0.3333333333333333,
+      "devices": 1,
+      "total_devices": 3,
+      "days_open": 55,
+      "locations_at_risk": 800,
+      "flags": [
+        "coverage",
+        "zone"
+      ]
+    },
+    {
+      "facility_id": "FAC051",
+      "customer": "CUST08",
+      "share": 0.3333333333333333,
+      "devices": 1,
+      "total_devices": 3,
+      "days_open": 54,
+      "locations_at_risk": 800,
+      "flags": [
+        "coverage",
+        "zone"
+      ]
+    },
+    {
+      "facility_id": "FAC093",
+      "customer": "CUST06",
+      "share": 1.0,
+      "devices": 2,
+      "total_devices": 2,
+      "days_open": 53,
+      "locations_at_risk": 800,
+      "flags": [
+        "coverage",
+        "stale",
+        "volume"
+      ]
+    },
+    {
+      "facility_id": "FAC058",
+      "customer": "CUST13",
+      "share": 0.3333333333333333,
+      "devices": 1,
+      "total_devices": 3,
+      "days_open": 51,
+      "locations_at_risk": 800,
+      "flags": [
+        "coverage",
+        "volume",
+        "zone"
+      ]
+    },
+    {
+      "facility_id": "FAC013",
+      "customer": "CUST04",
+      "share": 0.2,
+      "devices": 1,
+      "total_devices": 5,
+      "days_open": 63,
+      "locations_at_risk": 640,
+      "flags": [
+        "clock"
+      ]
+    },
+    {
+      "facility_id": "FAC102",
+      "customer": "CUST03",
+      "share": 0.2,
+      "devices": 1,
+      "total_devices": 5,
+      "days_open": 63,
+      "locations_at_risk": 640,
+      "flags": [
+        "coverage",
+        "zone"
+      ]
+    },
+    {
+      "facility_id": "FAC104",
+      "customer": "CUST09",
+      "share": 0.2,
+      "devices": 1,
+      "total_devices": 5,
+      "days_open": 62,
+      "locations_at_risk": 640,
+      "flags": [
+        "coverage"
+      ]
+    },
+    {
+      "facility_id": "FAC042",
+      "customer": "CUST06",
+      "share": 0.3333333333333333,
+      "devices": 1,
+      "total_devices": 3,
+      "days_open": 49,
+      "locations_at_risk": 800,
+      "flags": [
+        "coverage",
+        "stale",
+        "volume"
+      ]
+    },
+    {
+      "facility_id": "FAC078",
+      "customer": "CUST04",
+      "share": 0.2,
+      "devices": 1,
+      "total_devices": 5,
+      "days_open": 60,
+      "locations_at_risk": 640,
+      "flags": [
+        "coverage",
+        "zone"
+      ]
+    },
+    {
+      "facility_id": "FAC062",
+      "customer": "CUST02",
+      "share": 0.2,
+      "devices": 1,
+      "total_devices": 5,
+      "days_open": 58,
+      "locations_at_risk": 640,
+      "flags": [
+        "coverage",
+        "stale"
+      ]
+    },
+    {
+      "facility_id": "FAC027",
+      "customer": "CUST11",
+      "share": 0.4,
+      "devices": 2,
+      "total_devices": 5,
+      "days_open": 27,
+      "locations_at_risk": 1280,
+      "flags": [
+        "clock",
+        "coverage",
+        "volume"
+      ]
+    },
+    {
+      "facility_id": "FAC057",
+      "customer": "CUST03",
+      "share": 0.3333333333333333,
+      "devices": 1,
+      "total_devices": 3,
+      "days_open": 42,
+      "locations_at_risk": 800,
+      "flags": [
+        "coverage",
+        "volume"
+      ]
+    },
+    {
+      "facility_id": "FAC060",
+      "customer": "CUST05",
+      "share": 0.2,
+      "devices": 1,
+      "total_devices": 5,
+      "days_open": 51,
+      "locations_at_risk": 640,
+      "flags": [
+        "coverage",
+        "volume",
+        "zone"
+      ]
+    },
+    {
+      "facility_id": "FAC064",
+      "customer": "CUST05",
+      "share": 0.5,
+      "devices": 1,
+      "total_devices": 2,
+      "days_open": 39,
+      "locations_at_risk": 800,
+      "flags": [
+        "clock"
+      ]
+    },
+    {
+      "facility_id": "FAC105",
+      "customer": "CUST02",
+      "share": 0.3333333333333333,
+      "devices": 1,
+      "total_devices": 3,
+      "days_open": 39,
+      "locations_at_risk": 800,
+      "flags": [
+        "coverage",
+        "volume",
+        "zone"
+      ]
+    },
+    {
+      "facility_id": "FAC021",
+      "customer": "CUST02",
+      "share": 0.2,
+      "devices": 1,
+      "total_devices": 5,
+      "days_open": 46,
+      "locations_at_risk": 640,
+      "flags": [
+        "clock"
+      ]
+    },
+    {
+      "facility_id": "FAC071",
+      "customer": "CUST10",
+      "share": 0.2,
+      "devices": 1,
+      "total_devices": 5,
+      "days_open": 46,
+      "locations_at_risk": 640,
+      "flags": [
+        "clock"
+      ]
+    },
+    {
+      "facility_id": "FAC082",
+      "customer": "CUST10",
+      "share": 0.5,
+      "devices": 1,
+      "total_devices": 2,
+      "days_open": 64,
+      "locations_at_risk": 400,
+      "flags": [
+        "clock"
+      ]
+    },
+    {
+      "facility_id": "FAC041",
+      "customer": "CUST11",
+      "share": 0.3333333333333333,
+      "devices": 1,
+      "total_devices": 3,
+      "days_open": 24,
+      "locations_at_risk": 800,
+      "flags": [
+        "coverage",
+        "volume",
+        "zone"
+      ]
+    },
+    {
+      "facility_id": "FAC048",
+      "customer": "CUST01",
+      "share": 0.5,
+      "devices": 1,
+      "total_devices": 2,
+      "days_open": 24,
+      "locations_at_risk": 800,
+      "flags": [
+        "coverage",
+        "zone"
+      ]
+    },
+    {
+      "facility_id": "FAC092",
+      "customer": "CUST03",
+      "share": 0.5,
+      "devices": 1,
+      "total_devices": 2,
+      "days_open": 23,
+      "locations_at_risk": 800,
+      "flags": [
+        "coverage",
+        "zone"
+      ]
+    },
+    {
+      "facility_id": "FAC028",
+      "customer": "CUST01",
+      "share": 0.5,
+      "devices": 1,
+      "total_devices": 2,
+      "days_open": 27,
+      "locations_at_risk": 600,
+      "flags": [
+        "coverage",
+        "volume"
+      ]
+    },
+    {
+      "facility_id": "FAC085",
+      "customer": "CUST03",
+      "share": 0.5,
+      "devices": 1,
+      "total_devices": 2,
+      "days_open": 38,
+      "locations_at_risk": 400,
+      "flags": [
+        "coverage",
+        "volume",
+        "zone"
+      ]
+    },
+    {
+      "facility_id": "FAC074",
+      "customer": "CUST13",
+      "share": 0.5,
+      "devices": 1,
+      "total_devices": 2,
+      "days_open": 34,
+      "locations_at_risk": 400,
+      "flags": [
+        "coverage",
+        "stale"
+      ]
+    },
+    {
+      "facility_id": "FAC094",
+      "customer": "CUST10",
+      "share": 0.3333333333333333,
+      "devices": 1,
+      "total_devices": 3,
+      "days_open": 17,
+      "locations_at_risk": 800,
+      "flags": [
+        "coverage",
+        "volume"
+      ]
+    },
+    {
+      "facility_id": "FAC032",
+      "customer": "CUST02",
+      "share": 0.5,
+      "devices": 1,
+      "total_devices": 2,
+      "days_open": 16,
+      "locations_at_risk": 600,
+      "flags": [
+        "coverage",
+        "volume"
+      ]
+    },
+    {
+      "facility_id": "FAC019",
+      "customer": "CUST03",
+      "share": 0.2,
+      "devices": 1,
+      "total_devices": 5,
+      "days_open": 13,
+      "locations_at_risk": 640,
+      "flags": [
+        "coverage",
+        "zone"
+      ]
+    },
+    {
+      "facility_id": "FAC026",
+      "customer": "CUST03",
+      "share": 0.2,
+      "devices": 1,
+      "total_devices": 5,
+      "days_open": 13,
+      "locations_at_risk": 640,
+      "flags": [
+        "stale"
+      ]
+    },
+    {
+      "facility_id": "FAC054",
+      "customer": "CUST08",
+      "share": 0.5,
+      "devices": 1,
+      "total_devices": 2,
+      "days_open": 8,
+      "locations_at_risk": 400,
+      "flags": [
+        "coverage",
+        "volume"
+      ]
+    },
+    {
+      "facility_id": "FAC070",
+      "customer": "CUST01",
+      "share": 0.2,
+      "devices": 1,
+      "total_devices": 5,
+      "days_open": 2,
+      "locations_at_risk": 640,
+      "flags": [
+        "coverage",
+        "volume"
+      ]
+    }
+  ],
+  "devices": 314,
+  "facilities": 110,
+  "days": 90
+}
