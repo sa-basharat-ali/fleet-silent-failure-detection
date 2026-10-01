@@ -110,9 +110,9 @@ detectors look equally important.
 
 ## Where this comes from
 
-I am the sole data engineer for a smart-retail vision platform running YOLO on Jetson
-hardware against existing CCTV across roughly 151 branches: edge SQLite, Postgres,
-Airbyte, Snowflake, dbt.
+Through my own consulting practice I was the CEO's data person at a smart-retail vision
+startup running YOLO on Jetson hardware against existing CCTV, across a 150-device fleet:
+edge SQLite, Postgres, Airbyte, Snowflake, dbt.
 
 The reason this project is about silent failures specifically is that I found one. An 80%
 upstream data loss, 37,000 rows landing against 177,000 expected, root-caused to edge
